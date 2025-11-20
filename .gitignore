@@ -1,0 +1,7 @@
+.venv
+build
+__pycache__
+.idea
+node_modules
+.next
+.env
